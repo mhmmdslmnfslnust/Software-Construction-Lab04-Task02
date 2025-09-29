@@ -1,0 +1,14 @@
+# Configuration file for Git practice
+
+# Application settings
+app_name = "Git Practice App"
+version = "1.0.0"
+debug_mode = true
+
+# Database settings (dummy)
+db_host = "localhost"
+db_port = 5432
+db_name = "git_practice"
+
+# This file will be useful for practicing git commands
+# You can modify these values to test different Git operations
